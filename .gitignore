@@ -1,3 +1,5 @@
 *.docx
 *.pdf
 .impeccable/
+videos/
+*.mp4
