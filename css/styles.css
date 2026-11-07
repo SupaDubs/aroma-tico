@@ -52,3 +52,5 @@ h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:clamp(1.7rem,4vw,2.5rem)}
   .split{grid-template-columns:1fr}.photo{aspect-ratio:16/10}
   .hero,.place{background:linear-gradient(180deg,rgba(40,24,16,.55),rgba(40,24,16,.8)),var(--img) center/cover}
 }
+/* Que nadie crea que el local existe. */
+.demo-note{display:inline-block;margin-bottom:14px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:.8rem}

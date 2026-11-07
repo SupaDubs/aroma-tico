@@ -15,6 +15,6 @@ document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 document.querySelector(".form").onsubmit = (e) => {
   e.preventDefault();
   const f = e.target, ok = f.checkValidity();
-  f.querySelector(".msg").textContent = ok ? "¡Gracias! Le responderemos pronto." : "Complete todos los campos con un correo válido.";
+  f.querySelector(".msg").textContent = ok ? "Este formulario es de demostración: no envía mensajes." : "Complete todos los campos con un correo válido.";
   if (ok) f.reset();
 };

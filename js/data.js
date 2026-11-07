@@ -52,8 +52,8 @@ window.SITE = {
     title: "Visítenos",
     address: "Avenida Central, 200 m norte de la iglesia, San José, Costa Rica",
     // Demo site: contact goes to KodexCR (+506 8430-4949), never to a made-up number that could be someone's.
-    phone: "+506 8430-4949", email: "hola@aromatico.cr",
+    phone: "+506 8430-4949", email: "contacto@kodexcr.com",
     hours: [["Lunes a viernes", "6:30 a. m. – 7:00 p. m."], ["Sábado y domingo", "7:30 a. m. – 8:00 p. m."]],
-    social: [["Instagram", "https://instagram.com/"], ["Facebook", "https://facebook.com/"], ["WhatsApp", "https://wa.me/50684304949"]],
+    social: [["Instagram", "https://www.instagram.com/kodexcr.cr/"], ["WhatsApp", "https://wa.me/50684304949"]],
   },
 };
