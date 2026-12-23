@@ -1,0 +1,1 @@
+MapLibre GL JS 6.23.1 (BSD-3-Clause). Cambio unico: los archivos .mjs se renombraron a .js porque el nginx del servidor (1.24) no sirve .mjs como JavaScript; la ruta del worker dentro de maplibre-gl.js se actualizo igual.

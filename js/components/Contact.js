@@ -16,4 +16,13 @@ window.Contact = ({ contact: c }) => `
     <button class="btn" type="submit">Enviar</button>
     <p class="msg" role="status"></p>
   </form>
-</div></section>`;
+</div>
+  <div class="wrap mapa-wrap reveal">
+    <div class="mapa" id="mapa" role="region" aria-label="Mapa de cómo llegar a Aroma Tico"
+      data-lng="${c.map.lng}" data-lat="${c.map.lat}" data-zoom="${c.map.zoom}"
+      data-title="Aroma Tico" data-address="${c.address}" data-hours="${c.hours[0][0]}: ${c.hours[0][1]}">
+      <a class="mapa-fallback" href="https://www.google.com/maps/search/?api=1&query=${c.map.lat},${c.map.lng}" target="_blank" rel="noopener">Abrir el mapa para llegar</a>
+    </div>
+    <p class="mapa-note">${c.map.note}.</p>
+  </div>
+</section>`;

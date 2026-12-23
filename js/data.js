@@ -51,6 +51,8 @@ window.SITE = {
   contact: {
     title: "Visítenos",
     address: "Avenida Central, 200 m norte de la iglesia, San José, Costa Rica",
+    // Demo location: a point on Avenida Central, San José. The cafe is fictional, so the map says so.
+    map: { lng: -84.0789, lat: 9.9337, zoom: 15.6, note: "Ubicación de ejemplo para la demostración" },
     // Demo site: contact goes to KodexCR (+506 8430-4949), never to a made-up number that could be someone's.
     phone: "+506 8430-4949", email: "contacto@kodexcr.com",
     hours: [["Lunes a viernes", "6:30 a. m. – 7:00 p. m."], ["Sábado y domingo", "7:30 a. m. – 8:00 p. m."]],
