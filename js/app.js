@@ -1,5 +1,5 @@
-const parts = [Navbar, Hero, About, Menu, Gallery, Place, Contact, Footer];
-document.getElementById("app").innerHTML = parts.map((c) => c(SITE)).join("");
+const main = [Hero, About, Menu, Place, Contact];
+document.getElementById("app").innerHTML = Navbar(SITE) + `<main id="contenido">${main.map((c) => c(SITE)).join("")}</main>` + Footer(SITE);
 
 // menú móvil
 const nav = document.querySelector(".navbar"), tgl = nav.querySelector(".nav-toggle");
@@ -15,6 +15,15 @@ document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 document.querySelector(".form").onsubmit = (e) => {
   e.preventDefault();
   const f = e.target, ok = f.checkValidity();
-  f.querySelector(".msg").textContent = ok ? "Este formulario es de demostración: no envía mensajes." : "Complete todos los campos con un correo válido.";
-  if (ok) f.reset();
+  const dicho = { nombre: "Escriba su nombre.", correo: "Escriba un correo válido, por ejemplo nombre@correo.com.", mensaje: "Escriba su mensaje." };
+  f.querySelectorAll("input,textarea").forEach((c) => {
+    c.setAttribute("aria-invalid", !c.checkValidity());
+    document.getElementById("e-" + c.name).textContent = c.checkValidity() ? "" : dicho[c.name];
+  });
+  f.querySelector(".msg").textContent = ok ? "Este formulario es de demostración: no envía mensajes." : "Revise los campos marcados.";
+  if (ok) f.reset(); else f.querySelector("[aria-invalid=true]").focus();
 };
+// al corregir un campo, se le quita la marca de error
+document.querySelectorAll(".form input,.form textarea").forEach((c) => c.addEventListener("input", () => {
+  if (c.checkValidity()) { c.removeAttribute("aria-invalid"); document.getElementById("e-" + c.name).textContent = ""; }
+}));

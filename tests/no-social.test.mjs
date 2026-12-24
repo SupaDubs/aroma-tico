@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 import vm from "node:vm";
 
 const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), "utf8");
-const PARTS = ["Navbar", "Hero", "About", "Menu", "Gallery", "Place", "Contact", "Footer"];
+const PARTS = ["Navbar", "Hero", "About", "Menu", "Place", "Contact", "Footer"];
 
 test("rendered page has no Instagram/Facebook, keeps WhatsApp", () => {
   const ctx = vm.createContext({});

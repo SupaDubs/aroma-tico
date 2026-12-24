@@ -4,12 +4,12 @@ window.SITE = {
   tagline: "Café de Costa Rica, servido con calma",
   nav: [
     ["inicio", "Inicio"], ["nosotros", "Quiénes somos"], ["menu", "Menú"],
-    ["galeria", "Galería"], ["local", "Nuestro local"], ["contacto", "Contacto"],
+    ["local", "Nuestro local"], ["contacto", "Contacto"],
   ],
   hero: {
     title: "El aroma de Costa Rica en cada taza",
     text: "Café de altura, desayunos de la abuela y postres caseros en un rincón tranquilo rodeado de plantas.",
-    cta: ["Ver el menú", "#menu"], cta2: ["Cómo llegar", "#contacto"], image: "assets/ventanal.jpg",
+    cta: ["Ver el menú", "#menu"], cta2: ["Cómo llegar", "#contacto"], image: "assets/ventanal.webp",
   },
   about: {
     title: "Quiénes somos",
@@ -22,31 +22,21 @@ window.SITE = {
       ["Frescura", "Café tostado en lotes pequeños."],
       ["Sostenibilidad", "Productores locales y empaques reutilizables."],
     ],
-    image: "assets/interior.jpg",
+    image: "assets/interior.webp",
   },
   menu: {
     title: "Nuestro menú",
     intro: "Precios en colones, impuestos incluidos.",
     items: [
-      { name: "Gallo pinto Aroma", desc: "Arroz y frijoles con huevo, natilla, plátano maduro y tortilla.", price: "₡3 800", img: "assets/gallo-pinto.jpg" },
-      { name: "Pastel tres leches", desc: "Esponjoso, bañado en tres leches con crema batida y canela.", price: "₡2 600", img: "assets/tres-leches.jpg" },
-      { name: "Café de especialidad", desc: "Espresso o filtrado de Tarrazú. Pídalo con arte latte.", price: "₡1 900", img: "assets/latte.jpg" },
-    ],
-  },
-  gallery: {
-    title: "Galería",
-    images: [
-      ["assets/latte.jpg", "Barista sirviendo arte latte"],
-      ["assets/gallo-pinto.jpg", "Desayuno de gallo pinto"],
-      ["assets/tres-leches.jpg", "Pastel tres leches y capuchino"],
-      ["assets/ventanal.jpg", "Taza de café junto al ventanal"],
-      ["assets/interior.jpg", "Barra de madera y plantas"],
+      { name: "Gallo pinto Aroma", desc: "Arroz y frijoles con huevo, natilla, plátano maduro y tortilla.", price: "₡3 800", img: "assets/gallo-pinto.webp" },
+      { name: "Pastel tres leches", desc: "Esponjoso, bañado en tres leches con crema batida y canela.", price: "₡2 600", img: "assets/tres-leches.webp" },
+      { name: "Café de especialidad", desc: "Espresso o filtrado de Tarrazú. Pídalo con arte latte.", price: "₡1 900", img: "assets/latte.webp" },
     ],
   },
   place: {
     title: "Nuestro local",
     text: "Madera natural, luz de ventana y muchas plantas. Un lugar para conversar, trabajar un rato o simplemente tomarse el café sin prisa.",
-    image: "assets/interior.jpg",
+    image: "assets/interior.webp",
   },
   contact: {
     title: "Visítenos",

@@ -2,7 +2,7 @@
 // repintado con los colores de Aroma Tico. Se carga solo cuando la sección entra en pantalla.
 const el = document.getElementById("mapa");
 if (el) {
-  const BRAND = { crema: "#f5ecdc", beige: "#e6d5b8", cafe: "#3b2418", verde: "#3f6b3a" };
+  const BRAND = { crema: "#f5ecdc", beige: "#e6d5b8", cafe: "#3b2418", verde: "#35592f" };
   const STYLE = "https://tiles.openfreemap.org/styles/liberty";
 
   // Repinta el estilo base: agua, parques, calles, edificios y etiquetas con la marca.
@@ -27,6 +27,11 @@ if (el) {
         set(l, "text-halo-width", 1.6);
       }
     }
+    // Etiquetas en español: el nombre en español del mapa si existe, y si no el nombre local (sin «1st Street» ni «Avenue»).
+    for (const l of style.layers) {
+      const tf = l.layout && l.layout["text-field"];
+      if (l.type === "symbol" && tf && JSON.stringify(tf).includes("name")) l.layout["text-field"] = ["coalesce", ["get", "name:es"], ["get", "name"]];
+    }
     return style;
   };
 
@@ -44,7 +49,7 @@ if (el) {
     const holder = document.createElement("div");
     const pin = document.createElement("button");
     pin.className = "mapa-pin"; pin.type = "button"; pin.setAttribute("aria-label", "Ver dirección y horario");
-    pin.style.backgroundImage = "url(assets/interior.jpg)";
+    pin.style.backgroundImage = "url(assets/interior.webp)";
     holder.append(pin);
     const card = document.createElement("div");
     const t = document.createElement("strong"); t.textContent = el.dataset.title;
